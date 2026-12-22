@@ -21,8 +21,7 @@ export default function Menu() {
             <MenuItem>
                {authenticated
                   ? <button type='button' onClick={logout} className='btn-reset'>Logout</button>
-                  // eslint-disable-next-line @next/next/no-html-link-for-pages -- API route, not a page
-                  : <a href='/api/auth/login'>Login with GitHub</a>}
+                  : <form action='/api/auth/login' className='inline'><button type='submit' className='btn-reset'>Login with GitHub</button></form>}
             </MenuItem>
          )}
          <MenuItem><button type='button' onClick={() => eventBus.dispatch('menu.item.settings.clicked')} className='btn-reset'>Settings</button></MenuItem>

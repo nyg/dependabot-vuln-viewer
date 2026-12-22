@@ -214,8 +214,8 @@ importers:
         version: 7.8.2
     devDependencies:
       '@nyg/eslint-config':
-        specifier: github:nyg/eslint-config#v1.0.1
-        version: https://codeload.github.com/nyg/eslint-config/tar.gz/bf2a8871df6105396d3f5aa184baa98dd3e01245(eslint-config-next@16.4.6(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))
+        specifier: github:nyg/eslint-config#v1.1.0
+        version: https://codeload.github.com/nyg/eslint-config/tar.gz/afff1588eaa4040e5b4e20145bf09f9c7e7a5f3f(eslint-config-next@16.4.6(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))
       '@tailwindcss/postcss':
         specifier: 4.3.5
         version: 4.3.5
@@ -667,9 +667,9 @@ packages:
     resolution: {integrity: sha512-nn5ozdjYQpUCZlWGuxcJY/KpxkWQs4DcbMCmKojjyrYDEAGy4Ce19NN4v5MduafTwJlbKc99UA8YhSVqq9yPZA==}
     engines: {node: '>=12.4.0'}
 
-  '@nyg/eslint-config@https://codeload.github.com/nyg/eslint-config/tar.gz/bf2a8871df6105396d3f5aa184baa98dd3e01245':
-    resolution: {gitHosted: true, integrity: sha512-b2hs1g4R18ZL4oERLl5hxf5mTt8jPKkre6lNjRlTiMBv1RkFd0I0cRR2JL2+yTG9SjCOQc5I/lXqaQQ9pwKQqg==, tarball: https://codeload.github.com/nyg/eslint-config/tar.gz/bf2a8871df6105396d3f5aa184baa98dd3e01245}
-    version: 1.0.1
+  '@nyg/eslint-config@https://codeload.github.com/nyg/eslint-config/tar.gz/afff1588eaa4040e5b4e20145bf09f9c7e7a5f3f':
+    resolution: {gitHosted: true, integrity: sha512-12rgMtFZ5nFXUi/StfxupD6Cv9tFD6teHtHGyB5EUVKKhZ/mhDSJx3QI0HgmBGDXLp6v6wggVvJ4uFE9fo5CkA==, tarball: https://codeload.github.com/nyg/eslint-config/tar.gz/afff1588eaa4040e5b4e20145bf09f9c7e7a5f3f}
+    version: 1.1.0
     peerDependencies:
       eslint: ^10.0.0
       eslint-config-next: '>=16.0.0'
@@ -2690,7 +2690,7 @@ snapshots:
 
   '@nolyfill/is-core-module@1.0.39': {}
 
-  '@nyg/eslint-config@https://codeload.github.com/nyg/eslint-config/tar.gz/bf2a8871df6105396d3f5aa184baa98dd3e01245(eslint-config-next@16.4.6(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))':
+  '@nyg/eslint-config@https://codeload.github.com/nyg/eslint-config/tar.gz/afff1588eaa4040e5b4e20145bf09f9c7e7a5f3f(eslint-config-next@16.4.6(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@stylistic/eslint-plugin': 5.10.0(eslint@10.16.0(jiti@2.7.0))
